@@ -3,7 +3,7 @@
 Game cho itch.io **Weekly AI Game Jam #7**, chủ đề **Fireworks**.
 Hạn nộp: **00:00 ngày 31/12/2026 giờ Việt Nam** = 17:00 UTC ngày 30/12/2026 (tức là hết ngày 30/12).
 
-Repo có ba file: `design.md` (file này), `index.html` (toàn bộ game, chạy không cần mạng) và `story.md` (kịch bản cốt truyện mới, đề xuất, chưa có trong game).
+Repo chỉ có hai file: `design.md` (file này) và `index.html` (toàn bộ game, chạy không cần mạng).
 Mọi chữ trong game và trên trang itch là tiếng Anh. Phần giải thích ở đây là tiếng Việt.
 
 **Một câu:** kéo dây cháy chậm trên mái nhà để mọi quả pháo nổ đúng nốt nhạc của nó, rồi quẹt đúng một que diêm.
@@ -12,30 +12,149 @@ Mọi chữ trong game và trên trang itch là tiếng Anh. Phần giải thíc
 
 ## 1. Story
 
-**Bối cảnh.** Đêm giao thừa ở một thị trấn đèn lồng ven sông, trời vừa tạnh mưa. Các mái bằng lát gạch đất nung còn ướt.
+**Phần này tiết lộ cái kết. Đừng dán lên itch.** Lời tiếng Anh dưới đây dùng nguyên văn trong game.
 
-**Nhân vật.** Old Khoi, thợ pháo già, đã bắn pháo giao thừa 51 năm. Năm nay tay ông run, không đặt dây được nữa. Bạn làm đôi tay cho ông.
+**Bối cảnh.** Đêm giao thừa ở một thị trấn đèn lồng ven sông, trời vừa tạnh mưa. Old Khoi, thợ pháo già, nhờ bạn đặt dây hộ vì tay ông run. Mỗi mái nhà giữ một câu của một bài hát. Nửa đêm, cả tám mái hát cùng nhau.
 
-**Ý chính.** Buổi bắn của ông là một bài hát. Mỗi mái nhà giữ một câu nhạc. Nửa đêm, cả tám mái hát cùng nhau. Ông luôn ở trên mái nên chưa bao giờ được đứng dưới phố xem pháo của chính mình. Tối nay ông xuống quảng trường.
+### Sự thật phía sau
 
-Lời kể rất ngắn: 3 câu mở đầu, mỗi màn một mẩu giấy 1–2 câu (kiêm hướng dẫn), 1 đoạn kết.
+Người chơi không bao giờ được đọc đoạn này.
 
-| Chỗ | Lời (tiếng Anh, dùng nguyên trong game) |
-|---|---|
-| Mở đầu 1 | For fifty-one years, Old Khoi has fired the New Year's show over this town. |
-| Mở đầu 2 | Tonight his hands shake too much to lay a fuse. He asked you to be his hands. |
-| Mở đầu 3 | Every roof holds one line of his song. Lay the fuse, strike one match, and let the shells sing it. |
-| 1 | Fire walks one tile every half beat. Drag from the matchbox to the red shell, then on to the blue one. |
-| 2 | Too early is as bad as too late. If a shell has to wait, send the fire for a walk. |
-| 3 | The baker's roof. Mind her chimneys, and never let a fuse cross itself. |
-| 4 | It rained at supper. Fuse will cross a wet tile, but standing water drowns it. |
-| 5 | Two shells on one beat need two fires. Drag out from the middle of a fuse to tie a knot. |
-| 6 | My wife laid these planks our first winter here. The fire has only two ways across. |
-| 7 | My own roof. I never found the end of this line. Maybe it was waiting for steadier hands. |
-| 8 | Every roof is loaded. I am going down to the square. In fifty-one years I have never seen it from there. |
-| Kết | Khoi stood in the square with everyone else. He did not look down once. / Happy New Year. |
+- "Bạn" là **vợ của ông Khoi**. Bà không còn nhận ra ông, và không biết mình là ai trên những mái nhà này.
+- Tay ông Khoi **không hề run**. Người run là bà. Ông mượn cái run của bà làm cớ, để bà không phải nghe rằng chính bà mới là người cần giúp.
+- Suốt năm mươi mốt năm, bà đặt dây, ông quẹt diêm. Đầu bà đã quên, nhưng tay bà vẫn nhớ. Người chơi giỏi dần lên qua từng mái chính là đôi tay ấy nhớ lại.
+- Bài hát là của bà. Bà hay ngân khi làm việc, ông chép lại bằng màu pháo. Bà luôn dừng ở câu bảy và hẹn: khi nào già sẽ nói cho ông biết đoạn kết. Rồi bà quên mất.
+- Bốn giao thừa nay (năm 48, 49, 50, 51), ông đưa bà **cùng một tờ giấy** nhờ giúp, như nhờ một người lạ. Ông chỉ gạch số năm cũ, viết số mới. Mỗi năm bà ngân thêm được một mẩu của câu cuối, ông lại chép thêm một mẩu.
+- Cả phố đều biết và cùng giữ kín.
 
-Câu nhạc màn 7 cố ý dừng ở hợp âm chưa giải quyết. Màn 8 giải quyết nó.
+### Ba luật khi viết
+
+1. Trong cả game, ông Khoi chỉ nói dối **một câu**: "my hands shake". Mọi câu khác đều đúng từng chữ, chỉ là người chơi hiểu sai.
+2. Không dùng các chữ *forget, remember, memory, sick, dead, love*. Không gọi tên cảm xúc. Chỉ tả vật, tay, ánh sáng, tiếng động.
+3. Mỗi mái: **một câu, một vật, một thẻ giấy**. Riêng mái 7 được nhiều hơn vì là nhà của họ.
+
+### Người chơi bị dẫn đi đâu
+
+| Đoạn | Người chơi tin rằng | Thật ra |
+|---|---|---|
+| Mái 1–3 | Một ông thợ pháo già tốt bụng nhờ người phụ việc | Người chồng dắt vợ đi lại đời mình, từng mái một |
+| Mái 4–6 | Vợ ông đã mất, buổi bắn này để tưởng nhớ bà | Bà đang ở ngay đây, tay đang cầm dây |
+| Mái 7 | Bà mất trước khi kịp nói đoạn kết | Bà quên mất đoạn kết |
+| Mái 8 | Ông tin tưởng giao nốt cuối cho mình | Chỉ mình bà biết nốt ấy |
+
+### Năm sợi manh mối
+
+| Manh mối | Gieo ở | Lần đầu hiểu là | Trả ở |
+|---|---|---|---|
+| **Số năm bị gạch** | Tờ giấy đầu tiên; số nhỏ trên tờ nhạc mái 8 | Ông già lẫn, đếm nhầm năm | Hình cuối của game: 51 bị gạch, viết 52 |
+| **Thẻ giấy buộc vào đồ vật** | Mái 1, 3, 7 | Nhãn hướng dẫn của game | Thẻ trên áo ông Khoi |
+| **Hai nét chữ** | Run: mái 2, 5, 7. Ngay ngắn: mọi chữ còn lại | Nét run là của ông Khoi | Mái 8: người chơi đặt nốt cuối, nét chì hiện ra **run** |
+| **Tay ông không run** | Chữ thẳng, phấn thẳng, tám mái pháo đã nạp xong | Không để ý, hoặc thấy hơi lạ | Ngọn đèn lồng ông cầm đứng yên |
+| **Tiếng ngân** | Mái 4 tới 7, chỉ khi đang kéo dây; buông tay là tắt | Nhà ai hát, hoặc hồn người vợ | Hai giọng cùng ngân ở cảnh kết |
+
+Nút trong game (Undo, Hint, Listen) vốn cũng là thẻ giấy đục lỗ, nên thẻ của ông Khoi lẫn vào giao diện ngay từ mái 1.
+
+### Mở đầu: tờ giấy của ông Khoi
+
+> 1. For ~~forty-eight~~ ~~forty-nine~~ ~~fifty~~ fifty-one years I have fired the New Year's show over this town.
+> 2. Tonight my hands shake too much to lay a fuse. Would you be my hands?
+> 3. Every roof holds one line of a song. Lay the fuse, strike one match, and let the shells sing it. I will be one roof ahead. *Khoi*
+
+Ông viết *a song*, không viết *my song*. Bài hát không phải của ông.
+
+### Tám mái
+
+Vật luôn đứng trên một ô vốn đã bị chặn, nên không ảnh hưởng lời giải.
+
+**1 · First Light · 8:40**
+- Giấy: Fire walks one tile every half beat. Drag from the matchbox to the red shell, then on to the blue one.
+- Vật: cửa cầu thang. Thẻ, nét ngay ngắn: `MATCHES` `RED` `BLUE` `STAIRS`
+- Qua màn: Down in the lane a boy shouts, "They have started!"
+- Thật ra: nhãn dán cho người hay quên tên đồ vật; `STAIRS` chẳng dạy chơi gì cả. Đứa trẻ nói *they*: cả phố biết có hai người.
+
+**2 · The Long Way · 9:10**
+- Giấy: Too early is as bad as too late. If a shell has to wait, send the fire for a walk.
+- Vật: áo khoác vắt trên ghế. Thẻ, nét run: `MY COAT`
+- Qua màn: It is cold up here. You try the coat on. It fits.
+- Thật ra: áo của bà, thẻ do bà tự viết khi bắt đầu lẫn. Mẩu giấy là cách ông đối xử với bà: chưa đến lúc thì đi đường vòng.
+
+**3 · Chimney Row · 9:40**
+- Giấy: The baker's roof. Mind her chimneys, and never let a fuse cross itself.
+- Vật: đĩa hai chiếc bánh còn bốc hơi. Thẻ, nét ngay ngắn: `EAT WHILE HOT`
+- Qua màn: The baker waves from her window with both arms. You wave back, to be polite.
+- Thật ra: bà bán bánh vẫy một người bạn cũ. Người ấy vẫy lại cho phải phép.
+
+**4 · Standing Water · 10:10**
+- Giấy: It rained at supper. Fuse will cross a wet tile, but standing water drowns it.
+- Vật: chiếc ô mở cạnh hộp diêm. Không có thẻ. Tiếng ngân bắt đầu.
+- Qua màn: The umbrella by the matches is still dripping. Whoever left it has only just gone.
+- Thật ra: ông chưa bao giờ rời bà quá một mái nhà. Ướt thì còn đi qua được, đứng lại trong nước mới tắt.
+
+**5 · One Knot · 10:40**
+- Giấy: Two shells on one beat need two fires. Drag out from the middle of a fuse to tie a knot.
+- Vật: nút chỉ đỏ đóng trên ống khói. Thẻ, nét run: `over, under, pull`
+- Qua màn: Your fingers had the knot tied before you finished reading the tag.
+- Thật ra: *tie the knot* là cưới nhau. Thẻ là bà tự nhắc mình cách thắt, nhưng tay bà không cần đọc.
+
+**6 · Two Roofs · 11:10**
+- Giấy: My wife laid these planks our first winter here. The fire has only two ways across.
+- Vật: chính tấm ván, mòn thành hai lối song song, một hẹp một rộng.
+- Qua màn: Two people have worn these planks hollow. Your feet find the hollows in the dark.
+- Thật ra: ông đang kể với bà về chính bà.
+
+**7 · Khoi's Roof · 11:40**
+- Giấy: My own roof. I never found the end of this line. She said she would tell me when we were old.
+- Vật: bàn thấp, **hai chén trà đều bốc hơi**, tờ giấy trắng. Thẻ, nét ngay ngắn: `HOME` trên cửa cầu thang. Nét run: `The end goes`, rồi bỏ trắng.
+- Qua màn: It still wants an ending. Below, people are putting on their coats. The show has always stopped here.
+- Thật ra: bà đã cố viết lại đoạn kết cho ông trước khi quên hẳn, chỉ kịp ba chữ. Chén thứ hai đang nóng vì có người sắp uống.
+- Câu nhạc mái này cố ý dừng ở hợp âm chưa giải quyết.
+
+**8 · Midnight · 11:59**
+- Giấy: Every roof is loaded. I am going down to the square. In fifty-one years I have never seen it from there.
+- Khi mọi quả khác đã đúng, giấy đổi thành: One gold shell is not on my sheet. I never learned where it goes.
+- Tờ nhạc: dải giấy phía trên ghi `48` `49` `50` `50`, là năm ông chép được từng mẩu. Cuối hàng là một tam giác nét đứt, trống, ghi `51`. Nút Listen dừng trước nốt cuối.
+- **Lật lần một, bằng luật chơi.** Suốt bảy mái, sai nửa phách là hỏng. Riêng quả vàng cuối này đặt ở phách nào sau phách 8 **cũng đúng**. Dây vừa chạm quả pháo, tiếng ngân cất lên đúng một nốt và tam giác trống được tô bằng bút chì, **nét run**.
+
+### Màn bắn lúc nửa đêm
+
+Đèn lồng cầm tay tụ dần ở quảng trường dưới tháp đồng hồ, mỗi mái một đông hơn. Từ mái 8, trong đó có **một ngọn không đung đưa**.
+
+1. Bảy câu nhạc nối nhau.
+2. **Im sáu phách.** Đám đèn bắt đầu tản ra về, vì mọi năm đến đây là hết.
+3. Câu tám cất lên. Các ngọn đèn quay lại.
+4. Quả vàng cuối nổ đúng phách mà người chơi đã chọn.
+
+### Kết
+
+**Quảng trường.** Các ngọn đèn tản đi. Ngọn đứng yên xuống bậc thềm, đi về phía mái nhà.
+
+> Down in the square every face is turned to the sky. One is turned to you.
+
+**Mái nhà ông Khoi, 12:20.** Bốn tiếng chân trên cầu thang. Ông ra khỏi cửa `HOME`, đi qua mái mỗi phách một ô rồi dừng bên bàn có hai chén trà.
+
+> "Good evening. That was a fine show. Was it you up here?"
+
+Chỉ có một nút: **I think so**
+
+> He lifts his lantern to see your face. The flame stands perfectly still.
+
+Rồi tới thẻ ghim trên áo ông, **nét run**. Đây là **lật lần hai**:
+
+> `KHOI. My husband.`
+
+Ba giây lặng. Giọng ông ngân câu bảy và dừng ở chỗ vẫn dừng. Sau đúng số phách người chơi đã bắt cả phố chờ, giọng kia ngân nốt cuối.
+
+**Tờ giấy.** Màn hình đen. Tờ giấy đầu game hiện lại. Tiếng ngòi bút gạch *fifty-one*, rồi viết từng chữ *fifty-two*. Đây là **lật lần ba**: tờ giấy đã được đưa ra bốn lần, và sang năm sẽ lại được đưa ra.
+
+> **Happy New Year**
+
+**Chơi lại là giao thừa năm sau.** Start lần nữa thì tờ giấy ghi *fifty-two*. Trên tờ nhạc mái 8, nốt chì của lần trước vẫn còn mờ ở đó.
+
+### Người chơi bỏ qua nhiều thì sao
+
+- Bỏ qua mọi mái vẫn gặp đủ: tờ giấy có số gạch, thẻ mái 1, giấy mái 6 và 7, thẻ trên áo, *fifty-two*. Bỏ qua mái 8 thì nốt cuối lấy phách 10.
+- Bấm Skip roof: "Someone has already laid that one."
+- Bấm Hint tới hết: "That is the whole route. Not one line wavers."
 
 ---
 
@@ -48,6 +167,7 @@ Câu nhạc màn 7 cố ý dừng ở hợp âm chưa giải quyết. Màn 8 gi�
 - Dây chạy xuyên qua quả pháo để đi tiếp.
 - Mỗi màu pháo là một nốt. Hai quả cùng màu đổi chỗ cho nhau được. Vì vậy người chơi phải tự tìm quả nào nổ trước.
 - **Qua màn** khi mọi quả nổ đúng phách của nốt cùng màu.
+- **Ngoại lệ duy nhất:** quả vàng cuối của màn 8 đúng ở mọi phách sau phách 8. Bài hát kết thúc ở chỗ người chơi đặt nó, và màn bắn nửa đêm dùng đúng phách đó.
 - **Dây có hạn** (đếm theo ô). Từ màn 5 có **nút thắt (knot)**: mỗi nút cho một chỗ chia nhánh. Hai quả nổ cùng lúc thì bắt buộc phải chia nhánh.
 - Mỗi lần thử chỉ quẹt **một que diêm**.
 
@@ -85,6 +205,8 @@ Phách −4 tới −1 đếm nhịp, diêm bén. Phách −2 lửa rời hộp 
 
 `S` hộp diêm · `R V G B E` pháo · `c p` vật cản (ống khói, chậu cây) · `w` vũng nước · `_` khe giữa hai mái · `=` ván
 
+Đồ vật của cốt truyện, cũng là vật cản: `h` cửa cầu thang · `j` ghế có áo · `k` đĩa bánh · `u` ô · `n` ống khói có nút chỉ đỏ · `t` bàn hai chén trà
+
 | # | Tên | Giờ | Dạy gì | Nốt (phách) | Dây | Nút | Ước lượng |
 |---|---|---|---|---|---|---|---|
 | 1 | First Light | 8:40 | kéo, quẹt | R2 B4 | 8 | 0 | 0:40 |
@@ -94,13 +216,13 @@ Phách −4 tới −1 đếm nhịp, diêm bén. Phách −2 lửa rời hộp 
 | 5 | One Knot | 10:40 | chia nhánh, hai quả một phách | R2 GB5 E7 | 18 | 1 | 1:10 |
 | 6 | Two Roofs | 11:10 | khe hẹp, hai nút | B2 RG4 E6 RB8 | 31 | 2 | 1:30 |
 | 7 | Khoi's Roof | 11:40 | tổng hợp | V2 G3 BR5 E6 VB8 | 36 | 2 | 1:40 |
-| 8 | Midnight | 11:59 | cả buổi bắn | R2 GB4 VE6 RB8 G10 | 38 | 3 | 2:00 + màn kết 0:45 |
+| 8 | Midnight | 11:59 | cả buổi bắn, nốt cuối tự do | R2 GB4 VE6 RB8 G(9, 10 hoặc 11) | 42 | 3 | 2:00 + màn kết khoảng 1:40 |
 
 Bản đồ các màn nằm trong `LEVELS` ở `index.html`. Mỗi màn đều được chọn bằng bộ tìm lời giải vét cạn, rồi được chơi thật bằng trình duyệt tự động. Lời giải dùng cho nút Hint cũng lấy từ đó.
 
-Màn 1–4 không chia nhánh nên số dây cho vừa đúng độ dài cần. Từ màn 5, dây dư 1–4 ô: phải đi chung đường rồi mới tách.
+Màn 1–4 không chia nhánh nên số dây cho vừa đúng độ dài cần. Từ màn 5, dây dư 1–4 ô: phải đi chung đường rồi mới tách. Màn 8 dư 8 ô: với 38 ô dây như trước, nốt cuối chỉ đặt được ở phách 10; với 42 ô, phách 9, 10 và 11 đều có lời giải.
 
-**Màn 8.** Bắn đúng cả câu nhạc thì quả cuối nổ vào lúc 0 giờ. Sau đó cả tám mái bắn lại bảy câu nhạc nối nhau thành một bài khoảng 37 giây, rồi tới lời kết. Bấm hai lần để rời màn kết sớm. Xem lại được từ Settings.
+**Màn 8.** Bắn đúng cả câu nhạc thì quả cuối nổ vào lúc 0 giờ. Sau đó cả tám mái bắn lại tám câu nhạc nối nhau thành một bài khoảng 50 giây, rồi tới ba cảnh kết (xem phần 1). Bấm hai lần để rời màn bắn sớm; trong cảnh kết, bấm một lần để sang cảnh sau. Xem lại được từ Settings.
 
 ---
 
@@ -119,6 +241,8 @@ Tất cả âm thanh được tổng hợp bằng Web Audio, không có file nà
 | B lam | ◆ | A | Ring: vòng nhẫn |
 | E lục | ■ | B | Palm: tàu cọ |
 
+- **Tiếng ngân** (khép miệng): sóng răng cưa lọc trầm, thêm hơi thở nhẹ, rung chậm, trượt giữa hai nốt. Từ màn 4 tới 7, cứ hai ô dây ngân một nốt, và ngân trước câu của mái kế tiếp. Ở màn 8 chỉ cất lên một lần, đúng nốt cuối. Cảnh kết có thêm giọng ông Khoi, thấp hơn một quãng tám.
+- Tiếng nhỏ của cảnh kết: chân trên cầu thang, chân trên gạch, ngòi bút.
 - Nền: bass, đàn gảy kiểu đàn tranh (Karplus–Strong), pad mềm, phách gỗ. Tiếng phóng làm trống trầm.
 - Vang: đáp ứng xung tổng hợp, có tiếng dội từ dãy nhà.
 - Lúc xếp dây: gió, tiếng phố xa, vài tiếng pháo lẻ, đàn gảy thưa theo hợp âm của màn.
@@ -133,7 +257,7 @@ Tất cả âm thanh được tổng hợp bằng Web Audio, không có file nà
 | 5 | G · Bm |
 | 6 | G · Bm · D |
 | 7 | Em · D · A(sus): chưa giải quyết |
-| 8 | D · Bm · G · D: giải quyết |
+| 8 | D · Bm · G · D: giải quyết, hợp âm D cuối rơi đúng vào nốt người chơi đặt |
 
 ---
 
@@ -160,15 +284,19 @@ Lấy cách làm từ game hồ cá (file mẫu), không lấy nội dung hay c�
 - **Khói**: đám khói mềm trôi theo gió và được chính quả pháo gần đó chiếu sáng.
 - **Mái**: gạch đất nung ướt, mạch vữa, phản chiếu, vũng nước. Mỗi quả nổ là một nguồn sáng thật hắt lên mái và dãy nhà.
 - **Phố**: nhà mái dốc, cửa sổ sáng, dây đèn lồng, tháp đồng hồ chỉ đúng giờ của từng màn.
+- **Quảng trường**: thềm đá cao dưới chân tháp đồng hồ, 30 ngọn đèn lồng cầm tay và một ngọn đứng yên của ông Khoi.
+- **Ông Khoi**: nón lá, áo xanh, đèn lồng trên tay, chỉ hiện ở cảnh kết, nhìn từ trên xuống rồi camera hạ gần.
 - **Dây**: thừng bện có vạch đỏ ở mỗi phách. Lửa chạy qua để lại than hồng rồi tro.
 
 ### Giao diện
 Giống đồ in của xưởng pháo: giấy bản ngà, mực chàm, đỏ son. Chữ tiêu đề là Phudu (phỏng chữ kẻ biển hiệu Việt Nam), chữ của ông Khoi là Patrick Hand, chữ nhỏ là Be Vietnam Pro.
 
+Thẻ giấy trên mái là HTML bám theo ô gạch, không chặn chuột. Nét run dùng cùng font Patrick Hand: từng chữ nghiêng lệch một chút rồi qua bộ lọc nhiễu SVG.
+
 ### An toàn ánh sáng
 - Màn đầu tiên là cảnh báo ánh sáng chớp, kèm công tắc **Reduce flashes**. Máy bật prefers-reduced-motion thì công tắc bật sẵn.
 - Khi bật: ánh sáng hắt lên trời và mái chỉ còn khoảng 1/6 và lên từ từ, tia pháo sáng dần thay vì lóe, không có hạt nhấp nháy, bloom thấp, camera không lắc, màn kết thưa hơn. Luật và nhịp không đổi.
-- Đã đo trên hình thật, chia màn hình thành 16 × 9 ô. Ở màn 6, khi bật thì bước nhảy độ sáng lớn nhất giữa hai hình giảm từ 0.085 xuống 0.002. Trong trọn 38 giây màn kết ở chế độ này, không ô nào chớp quá 2 lần/giây. Đây là phép đo tự làm, không phải chứng nhận y tế.
+- Đã đo trên hình thật, chia màn hình thành 16 × 9 ô. Ở màn 6, khi bật thì bước nhảy độ sáng lớn nhất giữa hai hình giảm từ 0.085 xuống 0.002. Trong trọn 50 giây màn bắn nửa đêm ở chế độ này, đo từng khung hình ở 30 hình/giây, không ô nào chớp quá 2 lần/giây. Đây là phép đo tự làm, không phải chứng nhận y tế.
 - Đổi được bất cứ lúc nào trong Settings.
 
 ---
