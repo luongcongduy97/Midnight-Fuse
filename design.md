@@ -168,7 +168,7 @@ Giống đồ in của xưởng pháo: giấy bản ngà, mực chàm, đỏ son
 ### An toàn ánh sáng
 - Màn đầu tiên là cảnh báo ánh sáng chớp, kèm công tắc **Reduce flashes**. Máy bật prefers-reduced-motion thì công tắc bật sẵn.
 - Khi bật: ánh sáng hắt lên trời và mái chỉ còn khoảng 1/6 và lên từ từ, tia pháo sáng dần thay vì lóe, không có hạt nhấp nháy, bloom thấp, camera không lắc, màn kết thưa hơn. Luật và nhịp không đổi.
-- Đã đo trên hình thật (màn 6 và màn kết, lưới 16 × 9 ô, 30 hình/giây): khi bật, bước nhảy độ sáng lớn nhất giữa hai hình giảm từ 0.085 xuống 0.002. Không ô nào chớp quá 2 lần/giây. Đây là phép đo tự làm, không phải chứng nhận y tế.
+- Đã đo trên hình thật, chia màn hình thành 16 × 9 ô. Ở màn 6, khi bật thì bước nhảy độ sáng lớn nhất giữa hai hình giảm từ 0.085 xuống 0.002. Trong trọn 38 giây màn kết ở chế độ này, không ô nào chớp quá 2 lần/giây. Đây là phép đo tự làm, không phải chứng nhận y tế.
 - Đổi được bất cứ lúc nào trong Settings.
 
 ---
