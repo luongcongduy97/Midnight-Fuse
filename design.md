@@ -69,7 +69,7 @@ Người chơi đếm được, không phải canh tay. Kết quả không phụ
 | Cắt dây | Chạm một ô dây: cắt phần phía sau ô đó | |
 | Listen: nghe thử câu nhạc | nút | L |
 | Strike: quẹt diêm | vuốt ngang hộp diêm hoặc bấm | Space |
-| Retry: thử lại ngay, giữ nguyên dây | nút, bấm được bất cứ lúc nào khi đang bắn | R |
+| Retry: thử lại ngay, giữ nguyên dây | nút (thay chỗ nút Strike khi đang bắn) | R |
 | Undo | nút | Z |
 | Clear | nút | C |
 | Hint: vẽ phấn đường tới quả kế tiếp | nút | H |
@@ -96,9 +96,11 @@ Phách −4 tới −1 đếm nhịp, diêm bén. Phách −2 lửa rời hộp 
 | 7 | Khoi's Roof | 11:40 | tổng hợp | V2 G3 BR5 E6 VB8 | 36 | 2 | 1:40 |
 | 8 | Midnight | 11:59 | cả buổi bắn | R2 GB4 VE6 RB8 G10 | 38 | 3 | 2:00 + màn kết 0:45 |
 
-Bản đồ các màn nằm trong `LEVELS` ở `index.html`. Mỗi màn đều được chọn bằng bộ tìm lời giải vét cạn, rồi được chơi thật bằng trình duyệt tự động.
+Bản đồ các màn nằm trong `LEVELS` ở `index.html`. Mỗi màn đều được chọn bằng bộ tìm lời giải vét cạn, rồi được chơi thật bằng trình duyệt tự động. Lời giải dùng cho nút Hint cũng lấy từ đó.
 
-**Màn 8.** Bắn đúng cả câu nhạc thì quả cuối nổ vào lúc 0 giờ. Sau đó cả tám mái bắn lại bảy câu nhạc nối nhau thành một bài khoảng 40 giây, rồi tới lời kết.
+Màn 1–4 không chia nhánh nên số dây cho vừa đúng độ dài cần. Từ màn 5, dây dư 1–4 ô: phải đi chung đường rồi mới tách.
+
+**Màn 8.** Bắn đúng cả câu nhạc thì quả cuối nổ vào lúc 0 giờ. Sau đó cả tám mái bắn lại bảy câu nhạc nối nhau thành một bài khoảng 37 giây, rồi tới lời kết. Bấm hai lần để rời màn kết sớm. Xem lại được từ Settings.
 
 ---
 
@@ -151,7 +153,9 @@ Lấy cách làm từ game hồ cá (file mẫu), không lấy nội dung hay c�
 | Một file HTML, lưu cài đặt, tôn trọng prefers-reduced-motion | Giống vậy, và three.js cùng font được nhúng thẳng nên chạy không cần mạng |
 
 ### Hình
-- **Sân chơi** ở nửa dưới, nhìn chếch từ trên. **Trời và phố** ở nửa trên. Khi quẹt diêm, camera ngả ra sau cho thấy trời, mái vẫn ở phía dưới để thấy lửa chạy và pháo soi xuống gạch ướt.
+- **Lúc xếp dây**: nhìn chếch từ trên xuống mái, quanh mái là phố đèn lồng (làm tối bớt để dễ nhìn dây).
+- **Lúc bắn**: camera ngả ra sau. Trời ở nửa trên, dãy phố và tháp đồng hồ ở giữa, mái vẫn ở phía dưới để thấy lửa chạy và pháo soi xuống gạch ướt.
+- Camera tự tính khoảng cách theo cửa sổ, nên vừa cả màn ngang lẫn điện thoại dọc.
 - **Pháo hoa**: hạt HDR cộng sáng, có vệt cong, lõi trắng nguội dần sang màu rồi sang than hồng, bloom, tone mapping.
 - **Khói**: đám khói mềm trôi theo gió và được chính quả pháo gần đó chiếu sáng.
 - **Mái**: gạch đất nung ướt, mạch vữa, phản chiếu, vũng nước. Mỗi quả nổ là một nguồn sáng thật hắt lên mái và dãy nhà.
@@ -163,7 +167,8 @@ Giống đồ in của xưởng pháo: giấy bản ngà, mực chàm, đỏ son
 
 ### An toàn ánh sáng
 - Màn đầu tiên là cảnh báo ánh sáng chớp, kèm công tắc **Reduce flashes**. Máy bật prefers-reduced-motion thì công tắc bật sẵn.
-- Khi bật: không còn chớp sáng trên trời và mái, pháo sáng lên từ từ, không có hạt nhấp nháy, bloom thấp, camera đứng yên, màn kết thưa hơn. Luật và nhịp không đổi.
+- Khi bật: ánh sáng hắt lên trời và mái chỉ còn khoảng 1/6 và lên từ từ, tia pháo sáng dần thay vì lóe, không có hạt nhấp nháy, bloom thấp, camera không lắc, màn kết thưa hơn. Luật và nhịp không đổi.
+- Đã đo trên hình thật (màn 6 và màn kết, lưới 16 × 9 ô, 30 hình/giây): khi bật, bước nhảy độ sáng lớn nhất giữa hai hình giảm từ 0.085 xuống 0.002. Không ô nào chớp quá 2 lần/giây. Đây là phép đo tự làm, không phải chứng nhận y tế.
 - Đổi được bất cứ lúc nào trong Settings.
 
 ---
