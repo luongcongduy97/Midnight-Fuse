@@ -9,7 +9,7 @@ export const SHOTS = [
   { id: 'B04', at: 28,  len: 4,  cap: 'Strike one match', in: .1, pos: 'top' },
   { id: 'B05', at: 32,  len: 8,  b0: 0, cap: 'Every burst is a note', in: 4.4, pos: 'mid' },
   { id: 'C06', at: 40,  len: 8,  cap: '5 colours. 5 shapes. 5 notes.', in: 4.6, pos: 'low' },
-  { id: 'D07', at: 48,  len: 8,  cap: '1 tile = half a beat', sub: 'Too early? Send the fire the long way.', in: .2, pos: 'top' },
+  { id: 'D07', at: 48,  len: 8,  cap: '1 tile = half a beat', sub: 'Too early? Send the fire the long way.', subAt: 700, in: .2, pos: 'top' },
   { id: 'D08', at: 56,  len: 8,  cap: 'Tie a knot. Split the fire.', in: .2, pos: 'top' },
   { id: 'D09', at: 64,  len: 8,  b0: 2, cap: 'Two fires. One beat.', in: 2.2, pos: 'low' },
   { id: 'E10', at: 72,  len: 8,  cap: '8 rooftops to solve', in: .1, pos: 'top', names: true },
