@@ -278,38 +278,67 @@ Lấy cách làm từ game hồ cá (file mẫu), không lấy nội dung hay c�
 | Bóng tiếp xúc dưới chân vật | Ảnh bóng tiếp xúc tính lại mỗi mái, cộng bóng trăng thật |
 | Bốn mức đồ họa, độ phân giải tự hạ khi chậm | Giống vậy |
 | Âm thanh tổng hợp, limiter ở đầu ra, tự dọn node | Giống vậy |
+| Khớp xương là lò xo giảm chấn, bước ẩn nên chạy đều ở mọi tốc độ khung hình (con vịt) | Hàm `spr`: pháo bẹp rồi bật, biển hiệu lắc, camera rung, thân ông Khoi |
+| Vải thật: lưới điểm nối bằng khoảng cách, giải Verlet (cánh buồm rách) | Dây đèn lồng trên mái và hai lá cờ lụa |
+| Một sự kiện đẩy mọi vật quanh nó: cá bơi qua thì sen nghiêng, thạch rung | Mỗi quả nổ phát một sóng áp suất chạy 26 ô/giây, vật ở xa phản ứng sau |
+| Kho hạt chung, nhiều loại hạt, đường đi tính bằng công thức | Thêm bốn loại tia: nảy trên gạch, đổi màu giữa chừng, nổ lách tách, lóe ống kính. Thêm kho giấy pháo |
+| Gợn nước do sự kiện, công thức chung cho CPU và GPU | Vòng sóng trong vũng và ánh rùng trên gạch ướt khi pháo phóng, pháo rơi, ngón tay chạm |
+| Lửa dò tia trên lưng cá | Bản nhẹ hơn: thẻ lửa, lưỡi lửa bị nhiễu ăn mòn |
+| Tia sáng xuyên nước, quang học ống kính | Tia sáng tỏa ra từ quả pháo sáng nhất, vòng không khí bẻ cong hình |
+| Nút bấm có lò xo, thẻ hiện ra có đà | Giống vậy cho nút, giấy ghi, con dấu, thẻ qua màn |
 | Một file HTML, lưu cài đặt, tôn trọng prefers-reduced-motion | Giống vậy, và three.js cùng font được nhúng thẳng nên chạy không cần mạng |
 
 ### Hình
 - **Lúc xếp dây**: nhìn chếch từ trên xuống mái, quanh mái là phố đèn lồng (làm tối bớt để dễ nhìn dây).
 - **Lúc bắn**: camera ngả ra sau. Trời ở nửa trên, dãy phố và tháp đồng hồ ở giữa, mái vẫn ở phía dưới để thấy lửa chạy và pháo soi xuống gạch ướt.
 - Camera tự tính khoảng cách theo cửa sổ, nên vừa cả màn ngang lẫn điện thoại dọc.
-- **Pháo hoa**: hạt HDR cộng sáng, có vệt cong, lõi trắng nguội dần sang màu rồi sang than hồng, bloom, tone mapping.
-- **Khói**: đám khói mềm trôi theo gió và được chính quả pháo gần đó chiếu sáng.
+- **Pháo hoa**: hạt HDR cộng sáng, có vệt cong, bloom. Đỏ đổi sang vàng giữa đường, viền nổ lách tách. Vàng rủ dài, rắc kim tuyến. Lam là hai vòng quanh một quả cầu nhấp nháy bạc. Lục rủ như tàu cọ, đầu tàu nổ quả nhỏ. Tím tách bốn. Màn bắn nửa đêm kết bằng một **thác lửa vàng** giăng ngang phố.
+- **Giữ màu**: đường cong sáng tính trên kênh lớn nhất rồi kéo màu theo, nên pháo đỏ vẫn đỏ, chỉ chỗ thật nóng mới trắng.
+- **Phóng pháo**: lửa phụt miệng ống, vòng khói lăn khỏi miệng, tia lửa nảy trên gạch, hai sợi tia xoắn quanh đường lên, giấy đỏ bắn tung.
+- **Khói**: rách mép nhờ hai lớp nhiễu trượt ngược nhau, sáng ở phía quay về quả pháo, bị sóng áp suất xô đi.
+- **Trời**: ba lớp mây hắt sáng từ phố và từ từng quả nổ, hai cỡ sao nhấp nháy, dải Ngân Hà, thỉnh thoảng một sao băng. 36 **đèn trời** thả từ phía sông, bay chậm suốt đêm.
 - **Mái**: gạch đất nung ướt, mạch vữa, phản chiếu mờ trên gạch và nét trong vũng nước, giọt mưa rơi thành vòng. Lan can trát vôi có gờ đá, trụ góc, hai cọc tre treo đèn. Mặt nhà phía dưới có phào, cửa chớp, bồn hoa, giàn hoa giấy. Mỗi quả nổ là một nguồn sáng thật hắt lên mái và dãy nhà.
 - **Đồ trên mái**: pháo là ống bìa sơn mài có đai đồng, dây thừng, nhãn in hình nốt nhạc và quả pháo gói giấy buộc dây. Hộp diêm mở hé. Ống khói xây từng viên gạch. Cây quất chậu sứ, bao lì xì. Ghế vắt áo, đĩa bánh trên khăn ca rô, ô giấy dầu vẽ hoa, nút đồng tâm, bàn trà.
 - **Phố**: nhà mái ngói cong đầu đao, cửa chớp, ban công, sân thượng phơi đồ, bồn nước gỗ, cây. Dây đèn lồng lụa ba dáng. Hai lớp đồi và ngôi chùa xa.
 - **Tháp đồng hồ**: đá xây, cửa vòm, mặt số La Mã, lầu chuông, mái cong. Chỉ đúng giờ của từng màn.
 - **Quảng trường**: thềm đá cao dưới chân tháp đồng hồ, lan can, bậc rộng, cột đèn. 30 người cầm đèn lồng và một ngọn đứng yên của ông Khoi.
 - **Ông Khoi**: nón lá, râu bạc, khăn len đỏ, áo chàm cài khuy vải, thẻ ghim trên ngực, cần tre treo đèn lồng. Có khớp hông, vai, khuỷu, cổ. Chỉ hiện ở cảnh kết. Khi ông nâng đèn, đầu và nón ngả ra sau nên lúc đó mới thấy mặt.
-- **Dây**: thừng bện ba tao có vạch đỏ ở mỗi phách, chỗ chia nhánh là một nút thắt thật. Lửa chạy qua để lại than hồng rồi tro.
+- **Dây**: thừng bện ba tao có vạch đỏ ở mỗi phách, chỗ chia nhánh là một nút thắt thật. Kéo tới đâu dây rơi xuống và nảy tới đó, cắt thì sợi văng ra. Lửa chạy qua để lại than hồng, tro và một sợi khói.
+- **Que diêm**: ra khỏi hộp, quẹt dọc thành hộp đúng phách −3,6, vòng sang đầu dây, chạm dây ở phách −2 rồi vẩy tắt. Tính theo phách nên luôn khớp nhạc.
+
+### Vật lý và chuyển động
+Phần `[PHYS]` trong `index.html`. Không thứ nào ở đây ảnh hưởng tới luật chơi hay nhịp: pháo vẫn nổ theo đồng hồ âm thanh.
+
+- **Sóng áp suất**: mỗi quả nổ và mỗi lần phóng đẩy đèn lồng, cờ, biển hiệu, lá cây, khói, bụi, đèn của đám đông. Càng xa càng muộn và càng nhẹ. CPU có `blast`, shader có `shockV`.
+- **Gió**: một hàm `gust` chung cho mọi thứ biết bay.
+- **Dây đèn lồng trên mái**: dây thật hai đầu ghim, mỗi đèn là một con lắc. Đưa chuột qua thì đèn đung đưa.
+- **Cờ lụa**: hai lá 5 × 14 điểm trên hai cọc đèn, gió đẩy vuông góc mặt vải, thanh tre dưới chân cờ giữ nặng.
+- **Pháo rơi vào chỗ** khi mở mái: rơi, nảy, bẹp, tung bụi. Kéo dây đúng phách thì pháo nhún, sai phách thì biển lắc đầu.
+- **Xác pháo đỏ**: giấy bay lên rồi chao xuống, nằm phẳng trên gạch và ở lại tới hết lượt bắn. Bấm thử lại thì gió quét đi.
+- **Camera**: ngồi trên lò xo, giật nhẹ khi phóng và nổ, từ từ quay theo quả pháo cuối. Mở mái mới thì hạ từ trên cao xuống.
+- **Đám đông** nhún theo từng quả nổ. **Ông Khoi** thở, dồn chân, vai xoay ngược hông, nón trễ nửa nhịp. **Ngọn đèn của ông vẫn đứng yên tuyệt đối**, không nhận gió và không nhận sóng.
+- Chạm vào vũng nước hoặc quả pháo cũng có phản ứng.
 
 ### Hiệu năng
 - Tia pháo chỉ được vẽ khi trên trời còn pháo. Mỗi mức đồ họa có số tia riêng.
 - Bóng trăng chỉ vẽ lại khi có vật trên mái thay đổi.
 - Nhà phố, tường và mặt tiền nằm thấp hơn mái nên không vẽ vào ảnh phản chiếu. Phố chia bốn cụm, cụm ngoài khung hình tự bị loại.
-- Đo bằng GPU giả lập, mái 8, mức mid, 960 × 540: mỗi khung hình tốn khoảng 1,5 lần bản model cũ (355 so với 236 ms), khởi động nhanh ngang nhau. Chưa đo trên máy và điện thoại thật.
+- Khói không vẽ vào ảnh phản chiếu. Trong màn bắn nửa đêm mỗi quả có ít khói hơn và khói tan nhanh hơn.
+- Vật lý chạy trên CPU tốn khoảng 0,2 ms mỗi khung hình (trong máy ảo).
+- Đo bằng GPU giả lập, mức mid, 960 × 540, so với bản trước khi nâng cấp: lúc xếp dây mái 8 nặng hơn khoảng 15% (477 so với 415 ms), giữa màn bắn nửa đêm nặng hơn khoảng 25% (447 so với 356 ms). Con số tuyệt đối không có nghĩa gì ngoài so sánh. Chưa đo trên máy và điện thoại thật.
 
 ### Giao diện
 Giống đồ in của xưởng pháo: giấy bản ngà, mực chàm, đỏ son. Chữ tiêu đề là Phudu (phỏng chữ kẻ biển hiệu Việt Nam), chữ của ông Khoi là Patrick Hand, chữ nhỏ là Be Vietnam Pro.
+
+Giấy có thớ. Nút bấm và thẻ có độ nảy lò xo. Khi mọi nốt đã đúng, con dấu son của ông Khoi đóng xuống góc tờ nhạc và que diêm trên nút Strike bén lửa. Qua màn thì từng nốt của câu nhạc được đóng lên thẻ. Màn tiêu đề có tia lửa chạy dọc dây.
 
 Thẻ giấy trên mái là HTML bám theo ô gạch, không chặn chuột. Nét run dùng cùng font Patrick Hand: từng chữ nghiêng lệch một chút rồi qua bộ lọc nhiễu SVG.
 
 ### An toàn ánh sáng
 - Màn đầu tiên là cảnh báo ánh sáng chớp, kèm công tắc **Reduce flashes**. Máy bật prefers-reduced-motion thì công tắc bật sẵn.
-- Khi bật: ánh sáng hắt lên trời và mái chỉ còn khoảng 1/6 và lên từ từ, tia pháo sáng dần thay vì lóe, không có hạt nhấp nháy, bloom thấp, camera không lắc, màn kết thưa hơn. Luật và nhịp không đổi.
-- Đã đo trên hình thật, chia màn hình thành 16 × 9 ô. Ở màn 6, khi bật thì bước nhảy độ sáng lớn nhất giữa hai hình giảm từ 0.085 xuống 0.002. Trong trọn 50 giây màn bắn nửa đêm ở chế độ này, đo từng khung hình ở 30 hình/giây, không ô nào chớp quá 2 lần/giây. Đây là phép đo tự làm, không phải chứng nhận y tế.
-- Sau khi thay model đã so lại một cặp nổ đỏ và lam với bản cũ, ở cả hai chế độ: bước nhảy sáng lớn nhất không tăng quá 0.02.
+- Khi bật: ánh sáng hắt lên trời và mái chỉ còn khoảng 1/6 và lên từ từ, tia pháo sáng dần thay vì lóe, không có hạt nhấp nháy, không lóe ống kính, không bẻ cong hình, tia sáng tỏa chỉ còn 1/5, lửa phụt yếu, bloom thấp, camera không rung, màn kết thưa hơn. Luật và nhịp không đổi.
+- Đã đo lại sau đợt nâng cấp effect, trên hình thật, chia màn hình thành 16 × 9 ô, từng khung hình ở 30 hình/giây. Trong trọn 48 giây màn bắn nửa đêm ở chế độ này: không ô nào chớp quá 1,5 lần/giây (một lần chớp là độ sáng tương đối lên rồi xuống từ 0,1 trở lên), bước nhảy độ sáng lớn nhất giữa hai hình là 0,063. Ở ba đoạn đo song song, bản trước nâng cấp là 0,070 tới 0,090, nên bản mới êm hơn.
+- Chế độ thường, đo một đoạn 3,8 giây giữa màn bắn: nhiều nhất 2,5 lần chớp mỗi giây, bằng bản trước. Đây là phép đo tự làm, không phải chứng nhận y tế.
 - Đổi được bất cứ lúc nào trong Settings.
 
 ---
