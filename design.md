@@ -177,7 +177,7 @@ Người chơi đếm được, không phải canh tay. Kết quả không phụ
 ### Phản hồi nhịp: vừa hình vừa tiếng
 - **Cue sheet** ở cạnh dưới là tờ giấy ghi câu nhạc. Hàng trên là nốt cần có. Hàng dưới là nốt mà dây hiện tại sẽ tạo ra, đổi ngay khi kéo.
 - Số phách viết phấn trên gạch, dọc theo dây. Số này khớp với số trên cue sheet.
-- Mỗi ô dây kéo ra kêu một nốt gảy. Chạm quả pháo đúng phách thì chuông kêu và quả pháo sáng viền. Sai phách thì tiếng đục.
+- Mỗi ô dây kéo ra kêu một nốt tre. Chạm quả pháo đúng phách thì nó hát nốt của màu mình và sáng viền. Sai phách thì tiếng đục.
 - Mỗi màu có hình riêng: ● ✕ ▲ ◆ ■, không cần phân biệt màu.
 - Khi nghe thử: vạch chạy trên cue sheet, quả pháo nháy vòng tròn đúng lúc, đếm 4 phách trước khi vào.
 
@@ -228,25 +228,80 @@ Màn 1–4 không chia nhánh nên số dây cho vừa đúng độ dài cần. 
 
 ## 3. Music
 
-Tất cả âm thanh được tổng hợp bằng Web Audio, không có file nào.
+Không có file âm thanh nào. Mọi tiếng đều do code tính ra. Phần `[AUDIO]` trong `index.html` chia làm hai:
 
-- 100 nhịp/phút, Rê trưởng ngũ cung (D E F♯ A B): câu nào ghép với câu nào cũng thuận.
-- **Tiếng nổ là giai điệu.** Mỗi quả có ba lớp: tiếng ùm trầm, tiếng nhiễu tỏa ra, và một tiếng chuông đúng cao độ của màu.
+- **`SND`, xưởng làm đàn.** Tính sẵn từng nhạc cụ, từng tiếng động thành mẫu âm ngắn, theo cách vật thật rung lên. Mỗi tiếng có hạt giống ngẫu nhiên riêng nên lần nào cũng ra y hệt. Chạy từng chút một lúc người chơi đọc màn cảnh báo.
+- **`AU`, dàn nhạc.** Chơi bài hát, trộn tiếng, đi theo tay người chơi.
 
-| Màu | Hình | Nốt | Kiểu nổ |
-|---|---|---|---|
-| R đỏ | ● | D | Peony: quả cầu đều |
-| V tím | ✕ | E | Crossette: mỗi tia tách làm bốn |
-| G vàng | ▲ | F♯ | Willow: liễu rủ dài |
-| B lam | ◆ | A | Ring: vòng nhẫn |
-| E lục | ■ | B | Palm: tàu cọ |
+100 nhịp/phút, Rê trưởng ngũ cung (D E F♯ A B): câu nào ghép với câu nào cũng thuận. **Tiếng nổ là giai điệu.**
 
-- **Tiếng ngân** (khép miệng): sóng răng cưa lọc trầm, thêm hơi thở nhẹ, rung chậm, trượt giữa hai nốt. Từ màn 4 tới 7, cứ hai ô dây ngân một nốt, và ngân trước câu của mái kế tiếp. Ở màn 8 chỉ cất lên một lần, đúng nốt cuối. Cảnh kết có thêm giọng ông Khoi, thấp hơn một quãng tám.
-- Tiếng nhỏ của cảnh kết: chân trên cầu thang, chân trên gạch, ngòi bút.
-- Nền: bass, đàn gảy kiểu đàn tranh (Karplus–Strong), pad mềm, phách gỗ. Tiếng phóng làm trống trầm.
-- Vang: đáp ứng xung tổng hợp, có tiếng dội từ dãy nhà.
-- Lúc xếp dây: gió, tiếng phố xa, vài tiếng pháo lẻ, đàn gảy thưa theo hợp âm của màn.
-- Hình bám theo đồng hồ âm thanh, có bù độ trễ loa.
+### Năm luật để nghe không mệt
+
+1. Bớt vùng 2–5 kHz, vùng tai nhạy và dễ chói nhất. Tiếng nghe nhiều nhất (kéo dây) phải là tiếng êm nhất.
+2. Tiếng nào cũng vào mềm. Không có sóng vuông, không có tiếng còi báo sai.
+3. Tiếng lặp lại thì có 2 tới 6 bản khác nhau, không bao giờ phát một bản hai lần liền, mỗi lần lệch chút cao độ và độ to.
+4. Mọi thứ có cao độ đều nằm trong thang âm của bài hát, kể cả ô dây, quả pháo rơi xuống mái và giọt nước.
+5. Pháo nổ thì dàn nhạc lùi lại một nhịp thở rồi mới trở lại.
+
+### Nhạc cụ
+
+| Nhạc cụ | Làm bằng cách nào | Vai |
+|---|---|---|
+| Đàn tranh | Cộng họa âm dây thép, gảy sát ngựa đàn, thùng gỗ, tắt hai chặng. Có **nhấn** (vuốt vào nốt), **rung**, **á** (vuốt cả dàn dây) | Nền chính, nhạc lúc xếp dây |
+| Đàn bầu | Gảy ở điểm nút, gần như giọng người, luyến và rung sâu | Mái 7, màn tiêu đề, khúc lắng cuối màn bắn |
+| Sáo trúc | Vòng lặp hơi và tiếng (một phép biến đổi Fourier ngược), rung muộn, láy đầu nốt | Bè đáp từ mái 4 |
+| T'rưng | Ống tre | Kéo dây, nốt chạy khi qua màn, chuông gió |
+| Trống, tang trống, song loan, sênh tiền | Mặt da, gỗ, đồng xu | Nhịp, đếm phách, trống Tết ở cuối |
+| Dàn dây và hợp xướng xa | PADsynth | Nền ấm |
+| Đàn nguyệt trầm | Dây to, họa âm đủ dày để loa điện thoại vẫn nghe ra bass | Bass |
+| Chuông đồng | Từng cặp họa âm lệch nhau chút xíu nên ngân có sóng | Tháp đồng hồ lúc nửa đêm |
+
+### Mỗi màu một nốt, một chất chuông
+
+| Màu | Hình | Nốt | Kiểu nổ | Nghe thêm, khớp với hình |
+|---|---|---|---|---|
+| R đỏ | ● | D | Peony: quả cầu đều | rìa lách tách sau 1,1 giây |
+| V tím | ✕ | E | Crossette: mỗi tia tách làm bốn | tách ở 0,52 giây, vọng lại hai nốt nhỏ |
+| G vàng | ▲ | F♯ | Willow: liễu rủ dài | ngân lâu nhất, kim tuyến rơi |
+| B lam | ◆ | A | Ring: vòng nhẫn | chuông rỗng như thủy tinh |
+| E lục | ■ | B | Palm: tàu cọ | đầu tàu nổ nhỏ sau 1,3 giây |
+
+Một quả nổ gồm: sóng áp suất đã làm tròn, tiếng ùm, tiếng chuông đúng cao độ, và một làn dây ngân lâu bằng lúc sao còn trên trời. Tiếng phóng là ống bìa ho một tiếng đúng phách, làm luôn tiếng trống. Quả nổ sai phách thì ùm đục, không có nốt.
+
+### Hai không gian vang
+Nhạc nằm trong một khoảng sân ấm. Tiếng nổ dội ra cả phố: bốn dãy nhà lần lượt, rồi quả đồi bên kia sông.
+
+### Nhạc đi theo truyện
+
+- **Tiêu đề:** cả bài hát chơi chậm bằng tay, bảy câu, rồi quay lại từ đầu. Không bao giờ có đoạn kết.
+- **Lúc xếp dây:** nhạc thưa, chậm hơn bài hát, không ô nhịp nào lặp lại y nguyên. Ngồi nghĩ lâu quá 80 giây thì nhạc tự thưa bớt. Hợp âm lấy từ mái đang chơi.
+- **Mỗi mái thêm một người chơi:** mái 1 chỉ có đàn tranh, rồi thêm phách, trống, sáo. **Mái 7 rút hết, chỉ còn tranh và bầu**, và treo ở hợp âm chưa giải quyết. Mái 8 có nhịp trống như tim đập.
+- **Quanh mái:** gió, sông, giọt nước từ mái hiên (mái 4 nhiều nhất, càng khuya càng khô), pháo lẻ ở xa, chuông gió tre, tiếng người ở quảng trường đông dần từ mái 3.
+- **Kéo dây:** dây dài ra thì nốt leo lên thang âm rồi đi xuống, đúng phách thì rõ hơn. Kéo nhanh thì thành một chuỗi nốt, không dồn cục.
+- **Mọi nốt đã đúng:** con dấu đóng xuống, bốn dây tranh đi lên.
+- **Qua màn:** tiếng reo, càng về khuya càng đông. Câu nhạc chạy lại một lượt bằng t'rưng trong lúc từng nốt đóng lên thẻ.
+- **Màn bắn nửa đêm:** chuông tháp, mỗi câu thêm người. Câu bảy chỉ còn đàn bầu. **Sáu phách chỉ có gió và sông.** Câu tám vào một mình rồi dồn trống tới nốt vàng cuối. Trống Tết, chuông, và đàn bầu đưa về nhà.
+- **Kết:** ông ngân câu bảy trên hợp âm treo. Bà ngân nốt cuối thì hợp âm mới về D. Sau *fifty-two*, cả bài hát chơi chậm bằng tay thêm một lần, lần này có đoạn kết ở đúng phách người chơi đã đặt.
+- **Tiếng ngân** (khép miệng): từ mái 4 tới 7, cứ hai ô dây ngân một nốt, và ngân trước câu của mái kế tiếp. Ở mái 8 chỉ cất lên một lần, đúng nốt cuối; lúc đó con dấu đóng xuống không kèm đàn để nhường chỗ.
+
+### Kỹ thuật
+- Tiếng chỉ được dựng trước 1,2 giây, nên màn bắn dài không nặng hơn màn ngắn. Hình bám theo đồng hồ âm thanh, có bù độ trễ loa.
+- Đầu ra: cắt dưới 30 Hz, dịu bớt 3 kHz và trên 7,5 kHz, limiter, rồi một đường cong bo tròn phần còn vượt để không bao giờ vỡ tiếng.
+- Đo bằng cách kết xuất chính đoạn code này ra file rồi phân tích, so với bản trước (âm lượng mặc định 80):
+
+| | Bản trước | Bản này |
+|---|---|---|
+| Kéo dây liền 16 ô: phần năng lượng ở 2–5 kHz | 28% | 0,7% |
+| Kéo dây liền 16 ô: phần trên 5 kHz | 15% | 0,05% |
+| Đỉnh thật cao nhất (mái 8, màn bắn nửa đêm) | +0,4 dB, có thể vỡ | −4,3 dB |
+| Hai giọng ngân ở cảnh kết | −12,9 LUFS, to hơn cả pháo | −24 LUFS |
+| Màn bắn nửa đêm | −17,6 LUFS | −17,0 LUFS |
+| Thời gian máy tính 66 giây âm thanh của màn bắn nửa đêm | 33 giây | khoảng 11 giây |
+
+- Cả tám câu nhạc và trọn màn bắn: mọi nốt đúng cao độ, đúng phách. Chưa đo trên điện thoại thật.
+- Chuẩn bị 128 mẫu âm mất khoảng 1,4 giây, chia nhỏ để không khựng hình. Chiếm khoảng 56 MB bộ nhớ.
+
+### Hợp âm
 
 | Màn | Hợp âm |
 |---|---|
