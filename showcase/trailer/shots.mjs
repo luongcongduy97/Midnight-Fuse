@@ -3,7 +3,7 @@
 export const W = 1920, H = 1080, FPS = 30, BPM = 100, BEAT = 60 / BPM, FPB = FPS * BEAT, MAX_SEC = 7;
 export const SHOTS = [
   { id: 'T00', at: 0,   len: 4,  still: true },
-  { id: 'A01', at: 4,   len: 8,  cap: 'New Year’s Eve', sub: 'One town. Eight rooftops. One song.', in: .8, pos: 'top' },
+  { id: 'A01', at: 4,   len: 8,  cap: 'New Year’s Eve', sub: 'One town. Eight rooftops. One song.', in: .8, pos: 'left' },
   { id: 'A02', at: 12,  len: 8,  sub: 'Old Khoi, the firework maker', in: 3, pos: 'low' },
   { id: 'B03', at: 20,  len: 8,  cap: 'Lay the fuse', in: .2, pos: 'top' },
   { id: 'B04', at: 28,  len: 4,  cap: 'Strike one match', in: .1, pos: 'top' },
