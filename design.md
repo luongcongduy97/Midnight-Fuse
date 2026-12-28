@@ -3,7 +3,7 @@
 Game cho itch.io **Weekly AI Game Jam #7**, chủ đề **Fireworks**.
 Hạn nộp: **00:00 ngày 31/12/2026 giờ Việt Nam** = 17:00 UTC ngày 30/12/2026 (tức là hết ngày 30/12).
 
-Repo chỉ có hai file: `design.md` (file này) và `index.html` (toàn bộ game, chạy không cần mạng).
+Game chỉ có hai file: `design.md` (file này) và `index.html` (toàn bộ game, chạy không cần mạng). Thư mục `showcase/trailer/` là bộ dựng video trailer, không thuộc game.
 Mọi chữ trong game và trên trang itch là tiếng Anh. Phần giải thích ở đây là tiếng Việt.
 
 **Một câu:** kéo dây cháy chậm trên mái nhà để mọi quả pháo nổ đúng nốt nhạc của nó, rồi quẹt đúng một que diêm.
